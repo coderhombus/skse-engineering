@@ -26,5 +26,5 @@ First stable release, extracted from EquipLoad (`phase-3` at a0d0075) and Exhaus
 - `maintenance/check-examples.sh` to compile the examples and run their tests.
 - `MAINTAINING.md`: versioning rules, release process, quality checklist.
 
-[Unreleased]: https://github.com/OWNER/skse-engineering/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/OWNER/skse-engineering/releases/tag/v1.0.0
+[Unreleased]: https://github.com/coderhombus/skse-engineering/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/coderhombus/skse-engineering/releases/tag/v1.0.0

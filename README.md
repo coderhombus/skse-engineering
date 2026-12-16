@@ -42,7 +42,7 @@ every project on the machine. The folder name should be `skse-engineering`, matc
 ### In a mod repository (git submodule, pinned to a release)
 
 ```
-git submodule add https://github.com/<you>/skse-engineering.git .claude/skills/skse-engineering
+git submodule add https://github.com/coderhombus/skse-engineering.git .claude/skills/skse-engineering
 git -C .claude/skills/skse-engineering checkout v1.0.0
 git add .gitmodules .claude/skills/skse-engineering
 git commit -m "Add skse-engineering skill v1.0.0"
@@ -55,7 +55,7 @@ afterwards).
 ### For yourself, in every project
 
 ```
-git clone https://github.com/<you>/skse-engineering.git ~/.claude/skills/skse-engineering
+git clone https://github.com/coderhombus/skse-engineering.git ~/.claude/skills/skse-engineering
 git -C ~/.claude/skills/skse-engineering checkout v1.0.0
 ```
 
