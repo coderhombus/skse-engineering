@@ -1,0 +1,35 @@
+# My Mod configuration
+#
+# Read when the game starts and rewritten when settings change in the in-game menu.
+# Every setting lists what it does, its default and its valid range. Values outside the
+# range are clamped; missing or invalid values fall back to the default and are reported
+# in the SKSE log (Documents/My Games/Skyrim Special Edition/SKSE/my-mod.log).
+
+[General]
+
+# Log detail: 0 trace, 1 debug, 2 info, 3 warnings, 4 errors, 5 critical, 6 off.
+# 1 logs every event with its inputs; 0 also logs every per-frame check. 0 and 1 write large logs.
+# Default: 2 | Valid: 0 to 6
+iLogLevel = 2
+
+[Costs.Player]
+
+# On: the mod changes this actor type's costs.
+# Off: vanilla behaviour. Takes effect immediately.
+# Default: true | Valid: true or false
+bPlayerEnabled = true
+
+# Multiplies every cost. 1.0 keeps the base cost, 0 makes everything free.
+# Default: 1.0 | Valid: 0.0 to 20.0
+fPlayerCostMult = 1.0
+
+[Costs.NPC]
+
+# On: the mod changes this actor type's costs.
+# Off: vanilla behaviour. Takes effect immediately.
+# Default: true | Valid: true or false
+bNPCEnabled = true
+
+# Multiplies every cost. 1.0 keeps the base cost, 0 makes everything free.
+# Default: 1.0 | Valid: 0.0 to 20.0
+fNPCCostMult = 1.0
